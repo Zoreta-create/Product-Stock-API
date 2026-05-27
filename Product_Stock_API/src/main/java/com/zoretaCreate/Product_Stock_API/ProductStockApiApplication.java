@@ -1,0 +1,13 @@
+package com.zoretaCreate.Product_Stock_API;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class ProductStockApiApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(ProductStockApiApplication.class, args);
+	}
+
+}
