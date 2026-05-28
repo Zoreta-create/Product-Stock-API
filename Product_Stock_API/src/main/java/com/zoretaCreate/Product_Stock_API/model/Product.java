@@ -1,5 +1,6 @@
 package com.zoretaCreate.Product_Stock_API.model;
 
+import com.zoretaCreate.Product_Stock_API.enums.ProductCategory;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -39,7 +40,8 @@ public class Product {
     private int quantity;
 
     @Column(nullable = false)
-    private String category;
+    @Enumerated(EnumType.STRING)
+    private ProductCategory category;
 
     @Column(nullable = false)
     private Boolean active = true;
